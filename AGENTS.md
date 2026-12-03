@@ -12,7 +12,7 @@ Bilingual (Indonesian/English) CV site built with Astro, deployed to Cloudflare 
 ## Code structure
 
 - All CV content lives in `src/data/cv.ts`. Never invent or embellish facts (jobs, dates, skills, results); change only what the owner gives you, in both languages.
-- The CV is a draft: both locales carry `noindex`, and `bun run deploy` refuses to publish while the draft flag is set. Don't clear the draft flag or deploy unless asked.
+- The CV is published on `cv.farulwananda.my.id`. Deploy only with `bun run deploy` (never bare `wrangler deploy`): it refuses to publish while `draft` in `src/data/cv.ts` is `true`. Don't change the draft flag or deploy unless asked.
 - Keep the A4 print layout working when you change styles.
 
 ## This project

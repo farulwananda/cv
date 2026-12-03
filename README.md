@@ -2,7 +2,7 @@
 
 A compact bilingual curriculum vitae built with Astro. The static site provides Indonesian and English pages, a theme control, and an A4 print layout.
 
-The CV content is a draft. Both locales carry `noindex`; the production deployment command checks that the draft flag has been cleared before publishing. Review every fact and translation in `src/data/cv.ts` before changing `draft` to `false`.
+The CV is published and indexable. `src/data/cv.ts` has a `draft` flag: while it is `true`, both locales carry `noindex` and `bun run deploy` refuses to publish. Set it back to `true` to take the CV out of search while you rework it.
 
 ## Development
 
@@ -27,6 +27,6 @@ bun run deploy:dry-run
 
 ## Cloudflare deployment
 
-The Worker serves static files from `dist`. Its intended custom domain is `farulwananda.my.id`; Astro uses the same domain for canonical URLs and the sitemap. Once the CV content is approved, set `draft: false`, run the checks above, and deploy with `bun run deploy`. Configure the custom domain in Cloudflare before directing visitors to it. The CV uses the apex domain until the portfolio is ready to take it over.
+The Worker serves static files from `dist` on the custom domain `cv.farulwananda.my.id`; Astro uses the same domain for canonical URLs and the sitemap (`astro.config.mjs`, `public/robots.txt`). The apex domain `farulwananda.my.id` belongs to the portfolio. Deploy with `bun run deploy`, which runs the checks, builds, and refuses to publish a draft.
 
 No database, API binding, or runtime secret is required.

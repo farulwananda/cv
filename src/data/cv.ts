@@ -80,7 +80,7 @@ export const ui = {
 } satisfies Record<Locale, Record<string, string>>;
 
 export const cv = {
-  draft: true,
+  draft: false,
   name: "Farul Ahmad Wananda",
   title: {
     id: "Software Engineer · Backend & DevOps",
