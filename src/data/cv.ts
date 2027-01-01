@@ -111,7 +111,7 @@ export const cv = {
     },
     {
       category: { id: "Cloud & operasi", en: "Cloud & operations" },
-      items: ["Google Cloud", "Linux", "VPS", "cPanel", "Deployment", { id: "Penanganan masalah produksi", en: "Production troubleshooting" }],
+      items: ["Google Cloud", "Cloudflare", "Linux", "VPS", "Docker", "Dokploy", "cPanel", "CI/CD", "Deployment", { id: "Penanganan masalah produksi", en: "Production troubleshooting" }],
     },
   ],
   experience: [
@@ -137,7 +137,7 @@ export const cv = {
     {
       company: "Masoem University",
       role: { id: "Software Engineer", en: "Software Engineer" },
-      period: { start: { year: 2025, month: 5 }, end: { year: 2026, month: 11 } },
+      period: { start: { year: 2025, month: 5 }, end: { year: 2026, month: 12 } },
       location: "Bandung",
       workMode: { id: "Remote", en: "Remote" },
       achievements: [
@@ -158,7 +158,7 @@ export const cv = {
     {
       company: "PT Media Promosi Online",
       role: { id: "Software Engineer", en: "Software Engineer" },
-      period: { start: { year: 2024, month: 9 }, end: { year: 2026, month: 11 } },
+      period: { start: { year: 2024, month: 9 }, end: { year: 2026, month: 12 } },
       location: "Denpasar, Bali",
       workMode: { id: "di lokasi", en: "On-site" },
       achievements: [
